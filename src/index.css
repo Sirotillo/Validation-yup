@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+html {
+  background-color: #f3f4f6;
+}
+
+html.dark {
+  background-color: #1f2937;
+}
